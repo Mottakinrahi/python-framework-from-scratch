@@ -1,12 +1,21 @@
 # RahiFrame
 
 ![Python](https://img.shields.io/badge/python-3.6%2B-blue.svg)
+![PyPI](https://img.shields.io/pypi/v/rahiframe.svg)
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
 ![Status](https://img.shields.io/badge/status-learning%20project-orange.svg)
 
 A Python web framework engineered from scratch — built to understand exactly how modern web frameworks work under the hood.
 
 > Most developers use Flask or Django without knowing what happens beneath `@app.route`. This project tears that abstraction apart and rebuilds it piece by piece.
+
+---
+
+## Installation
+
+```bash
+pip install rahiframe
+```
 
 ---
 
@@ -50,7 +59,13 @@ RahiFrame is a fully functional **WSGI-based Python web framework** built withou
 
 ## Setup
 
-**Install dependencies:**
+**Install via PyPI:**
+
+```bash
+pip install rahiframe
+```
+
+**Or install dependencies manually:**
 
 ```bash
 pip install gunicorn webob parse requests requests-wsgi-adapter jinja2 whitenoise
